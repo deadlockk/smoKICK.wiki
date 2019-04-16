@@ -1,7 +1,6 @@
 
 ***
-# 스마트워치를 이용한 금연 도우미 애플리케이션 
-# [ SmoKick ]
+# 스마트워치를 이용한 금연 도우미 애플리케이션[SmoKick]
 
 ***
  A recognition of smoking gesture using smart watch sensors
