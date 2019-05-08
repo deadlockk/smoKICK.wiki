@@ -17,8 +17,8 @@ Various ways for support ( Community, VS mode )
 
 1. [Introduction](https://github.com/deadlockk/smoKICK/wiki/1.-Introduction)
 
-2. [System Architecture](https://github.com/chany219/killtheking/wiki/2.-Planning-&-Concept)
+2. [System Architecture](https://github.com/deadlockk/smoKICK/wiki/2.-System-Architecture)
 
-3. [Implementation](https://github.com/chany219/killtheking/wiki/3.-Contents)
+3. [Implementation](https://github.com/deadlockk/smoKICK/wiki/3.-Implementation)
 
-4. [How to use(Opensource Document)](https://github.com/chany219/killtheking/wiki/4.-Key-features-&-Technology)
+4. [How to use(Opensource Document)](https://github.com/deadlockk/smoKICK/wiki/4.-How-to-use(API-Documentation)
