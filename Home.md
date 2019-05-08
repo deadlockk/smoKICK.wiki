@@ -15,7 +15,7 @@ Automatically detect smoking action
 Various ways for support ( Community, VS mode )
 > > >
 
-1. [Main Goal & Description](https://github.com/chany219/killtheking/wiki/1.-Main-Goal-&-Description)
+1. [Main Goal & Description](https://github.com/deadlockk/smoKICK/wiki/1.-Introduction)
 
 2. [Planning & Concept](https://github.com/chany219/killtheking/wiki/2.-Planning-&-Concept)
 
