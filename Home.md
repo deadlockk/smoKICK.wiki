@@ -21,4 +21,4 @@ Various ways for support ( Community, VS mode )
 
 3. [Implementation](https://github.com/deadlockk/smoKICK/wiki/3.-Implementation)
 
-4. [How to use(Opensource Document)](https://github.com/deadlockk/smoKICK/wiki/4.-How-to-use(API-Documentation)
+4. [How to use(Opensource Document)](https://github.com/deadlockk/smoKICK/wiki/4.-How-to-use(API-Documentation))
