@@ -15,10 +15,10 @@ Automatically detect smoking action
 Various ways for support ( Community, VS mode )
 > > >
 
-1. [Introduction](https://github.com/deadlockk/smoKICK/wiki/1.-Introduction)
+# 1. [Introduction](https://github.com/deadlockk/smoKICK/wiki/1.-Introduction)
 
-2. [System Architecture](https://github.com/deadlockk/smoKICK/wiki/2.-System-Architecture)
+# 2. [System Architecture](https://github.com/deadlockk/smoKICK/wiki/2.-System-Architecture)
 
-3. [Implementation](https://github.com/deadlockk/smoKICK/wiki/3.-Implementation)
+# 3. [Implementation](https://github.com/deadlockk/smoKICK/wiki/3.-Implementation)
 
-4. [How to use(Opensource Document)](https://github.com/deadlockk/smoKICK/wiki/4.-How-to-use(API-Documentation))
+# 4. [How to use(API-Documentation)](https://github.com/deadlockk/smoKICK/wiki/4.-How-to-use(API-Documentation))
