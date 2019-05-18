@@ -13,7 +13,26 @@
     * Smart Watch: Automatically detect smoking action
     
     * Application: Various ways for support ( Community, VS mode )
-> > >
+
+### Installation
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.2.1'
+
+        // NOTE: Do not place your application dependencies here; they belong
+        // in the individual module build.gradle files
+        classpath "io.realm:realm-gradle-plugin:4.4.0"
+        classpath 'com.google.gms:google-services:4.1.0'
+    }
+
+    defaultConfig {
+        minSdkVersion 20
+        targetSdkVersion 26
+        versionCode 5
+        versionName "1.1.1"
+    }
+
+    buildToolsVersion '28.0.3'
+
 
 # 1. [Introduction](https://github.com/deadlockk/smoKICK/wiki/1.-Introduction)
 
