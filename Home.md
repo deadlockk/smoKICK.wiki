@@ -10,9 +10,9 @@
 *  안형주(a301dks@naver.com)
 
 > > > ###  Objective
-Automatically detect smoking action
+* Smart Watch: Automatically detect smoking action
 
-Various ways for support ( Community, VS mode )
+* Application: Various ways for support ( Community, VS mode )
 > > >
 
 # 1. [Introduction](https://github.com/deadlockk/smoKICK/wiki/1.-Introduction)
